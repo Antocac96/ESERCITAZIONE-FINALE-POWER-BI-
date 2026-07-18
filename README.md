@@ -202,10 +202,10 @@ This project allowed me to practice:
 
 # 👤 Author
 
-**[Your Name]**
+**[Antonio Cacopardo]**
 
-Aspiring Data Analyst | Business Intelligence Enthusiast
+Aspiring Data Analyst | Business Analyst
 
-LinkedIn: [Your LinkedIn]
 
-GitHub: [Your GitHub]
+
+
